@@ -1,3 +1,6 @@
 node_modules
 uploads
+!.env.example
+!.env.sample
+!.env.template
 config.bat
